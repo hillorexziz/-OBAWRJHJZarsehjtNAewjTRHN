@@ -1,0 +1,17 @@
+{
+  "name": "anomaly-site",
+  "version": "1.0.0",
+  "description": "ANOMALY SOFT landing page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0"
+  }
+}
